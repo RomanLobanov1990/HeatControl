@@ -1,8 +1,8 @@
 {
   "name": "HeatControl",
   "about": "проект HeatControl",
-  "version": "3.0",
-  "notes": "новая версия 3.0",
+  "version": "3.1",
+  "notes": "дисплей гаснет через некоторое время, если нет взаимодействия",
   "builds": [
     {
       "chipFamily": "ESP32",
